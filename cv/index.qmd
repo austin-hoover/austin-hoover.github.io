@@ -488,7 +488,7 @@ Organizing committee, International Muon Collider Collaboration (IMCC) Annual Me
 :::
 
 ::: {.cv-entry}
-United States Muon Collider Collaboration (USMCC)
+United States Muon Collider Collaboration (USMCC) - Accelerator Coordination
 
 ::: {.cv-year}
 2025–
