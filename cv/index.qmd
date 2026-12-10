@@ -488,11 +488,11 @@ Organizing committee, International Muon Collider Collaboration (IMCC) Annual Me
 :::
 
 ::: {.cv-entry}
-United States Muon Collider Collaboration (USMCC) Leadership Strategy Group (Proton Driver)
+United States Muon Collider Collaboration (USMCC)
 
 ::: {.cv-year}
 2025–
 :::
 :::
 
-Reviewer for Physical Review Letters (1), Physical Review Accelerators and Beams (2), and Nature Communications Physics (1).
+Reviewer for Physical Review Letters (1), Physical Review Accelerators and Beams (3), and Nature Communications Physics (1).
